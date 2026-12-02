@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "my-vibe-kit",
+  "displayName": "My Vibe Kit",
+  "version": "1.0.0",
+  "description": "Token-efficient Antigravity engineering ecosystem with specialized skills, subagents, workflows, and reusable prompts.",
+  "author": {
+    "name": "Eduuhdrft",
+    "url": "https://github.com/Eduuhdrft"
+  },
+  "repository": "https://github.com/Eduuhdrft/my-vibe-kit",
+  "license": "MIT",
+  "keywords": [
+    "nextjs",
+    "react",
+    "tailwind",
+    "shadcn",
+    "postgres",
+    "firebase",
+    "playwright",
+    "gemini",
+    "mcp",
+    "security",
+    "subagents"
+  ],
+  "suggestedPrompts": [
+    "Follow workflows/feature-development.md to design and build a new feature",
+    "Run researcher and architect to audit this codebase before making changes",
+    "Review current branch changes using reviewer and security-engineer"
+  ]
+}
