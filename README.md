@@ -50,17 +50,24 @@ Or selectively load skills/agents in `~/.gemini/config/` or `.agents/` — see [
 
 ## Skills (`skills/`)
 
-### Stack & Quality Skills (15)
-- **Frontend**: `nextjs-expert`, `react-ui-reviewer`, `tailwind-design-system`, `shadcn-specialist`
+### Stack & Quality Skills (16)
+- **Frontend & Design**: `nextjs-expert`, `react-ui-reviewer`, `tailwind-design-system`, `shadcn-specialist`, `design-craft`
 - **Backend & Data**: `firebase-specialist`, `firestore-architect`, `postgres-specialist`, `api-design-reviewer`
 - **AI & Protocol**: `gemini-specialist`, `mcp-specialist`
 - **Quality, Security & Delivery**: `playwright-e2e`, `bug-hunter`, `security-reviewer`, `performance-reviewer`, `pr-generator`
 
-### Curated Upstream Skills (10)
+### Curated Upstream Skills (12)
 - [`anthropics/skills`](https://github.com/anthropics/skills): `frontend-design`, `webapp-testing`, `skill-creator`
 - [`obra/superpowers`](https://github.com/obra/superpowers): `brainstorming`, `writing-plans`, `executing-plans`, `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `requesting-code-review`
+- [`pbakaus/impeccable`](https://github.com/pbakaus/impeccable): `impeccable`
+- [`heydamir/unslop`](https://github.com/heydamir/unslop): `unslop`
 
 See [`docs/CATALOG.md`](docs/CATALOG.md) for the full skill boundary and hand-off matrix.
+
+## External Requirements (Optional)
+
+- **Unslop (`snapshot.mjs`, `story.mjs`)**: Node.js 22+, Playwright (for URL snapshots/renders), and `ffmpeg` (only when rendering MP4 story videos).
+- **Impeccable (`scripts/impeccable`)**: Optional native `impeccable-engine` binary for automated context/screenshot commands (works without it in fallback mode).
 
 ## Workflows, Prompts & Templates
 
@@ -76,4 +83,7 @@ See [`docs/CATALOG.md`](docs/CATALOG.md) for the full skill boundary and hand-of
 
 ## Licenses
 
-Upstream skills retain their original licenses (`anthropics-LICENSE`, `superpowers-LICENSE`). Verify license terms before redistributing.
+Upstream skills retain their original licenses (`anthropics-LICENSE`, `superpowers-LICENSE`, `skills/impeccable/LICENSE`, `skills/impeccable/NOTICE.md`, `skills/unslop/LICENSE`). Verify license terms before redistributing.
+
+- Impeccable por Paul Bakaus (Apache 2.0) - https://github.com/pbakaus/impeccable
+- Unslop por Damir Sokolovsky (@heydamir) (CC BY 4.0) - https://github.com/heydamir/unslop

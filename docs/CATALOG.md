@@ -29,10 +29,13 @@
 | `mcp-specialist` | MCP servers (stdio/HTTP), `mcp_config.json`, OAuth, tool budgets | Gemini API calls -> `gemini-specialist`; REST/GraphQL -> `api-design-reviewer` |
 | `gemini-specialist` | `@google/genai`, AI SDK, structured outputs, model tiers, caching | MCP protocol -> `mcp-specialist`; agent skills -> `skill-creator` |
 | `api-design-reviewer` | REST/GraphQL contracts, status codes, zod, pagination, errors | DB design -> `postgres-specialist`; OWASP audit -> `security-reviewer` |
+| `design-craft` | Unified UI direction (`impeccable`) + 9-pass anti-slop polish (`unslop`) | CSS tokens -> `tailwind-design-system`; React state -> `react-ui-reviewer` |
 
 ## Upstream Core Skills (`skills/`)
 - **anthropics/skills**: `frontend-design`, `webapp-testing`, `skill-creator`
 - **obra/superpowers**: `brainstorming`, `writing-plans`, `executing-plans`, `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `requesting-code-review`
+- **pbakaus/impeccable**: `impeccable`
+- **heydamir/unslop**: `unslop`
 
 ## Workflows (`workflows/`) & Prompts (`prompts/`)
 - **Workflows**: `feature-development.md`, `bug-fixing.md`, `architecture-review.md`, `security-review.md`, `code-review-process.md`, `release-process.md`
