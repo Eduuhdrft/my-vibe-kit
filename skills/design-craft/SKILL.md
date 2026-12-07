@@ -1,6 +1,6 @@
 ---
 name: design-craft
-description: Unified UI design and anti-slop polish skill combining Impeccable (art direction, surface modes, heuristic critique) with Unslop (9-pass craft refinement: spacing, color, icons, copy, type, layout, details, visuals, motion). Use when designing or refactoring any web interface to eliminate generic AI templates and achieve intentional, domain-authentic craft. Not for backend-only tasks.
+description: "Unified UI design and anti-slop polish skill combining Impeccable (art direction, surface modes, heuristic critique) with Unslop (9-pass craft refinement: spacing, color, icons, copy, type, layout, details, visuals, motion). Use when designing or refactoring any web interface to eliminate generic AI templates and achieve intentional, domain-authentic craft. Not for backend-only tasks."
 license: MIT
 ---
 
